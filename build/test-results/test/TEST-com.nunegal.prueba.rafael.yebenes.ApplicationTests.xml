@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nunegal.prueba.rafael.yebenes.ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-11T16:09:00.711Z" hostname="LATORRE" time="0.491">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.nunegal.prueba.rafael.yebenes.ApplicationTests" time="0.491"/>
+  <system-out><![CDATA[17:08:58.658 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.nunegal.prueba.rafael.yebenes.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:08:58.706 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.nunegal.prueba.rafael.yebenes.Application for test class com.nunegal.prueba.rafael.yebenes.ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2025-11-11T17:08:59.081+01:00  INFO 2284 --- [rafael.yebenes] [    Test worker] c.n.p.rafael.yebenes.ApplicationTests    : Starting ApplicationTests using Java 17.0.15 with PID 2284 (started by teren in C:\Users\teren\Documents\Prueba Tecnica Nunegal\ryebenes_nunegal\ryebenes_nunegal_back)
+2025-11-11T17:08:59.081+01:00  INFO 2284 --- [rafael.yebenes] [    Test worker] c.n.p.rafael.yebenes.ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-11-11T17:08:59.777+01:00  INFO 2284 --- [rafael.yebenes] [    Test worker] o.s.cloud.context.scope.GenericScope     : BeanFactory id=935034e5-29ef-3eb9-a6c6-85f44522f36e
+2025-11-11T17:09:00.597+01:00  INFO 2284 --- [rafael.yebenes] [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-11-11T17:09:00.661+01:00  INFO 2284 --- [rafael.yebenes] [    Test worker] c.n.p.rafael.yebenes.ApplicationTests    : Started ApplicationTests in 1.812 seconds (process running for 2.459)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
